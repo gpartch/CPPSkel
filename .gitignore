@@ -1,0 +1,7 @@
+testing/
+*.gch
+*.out
+build/
+.vscode/
+data/
+cpp_skel
